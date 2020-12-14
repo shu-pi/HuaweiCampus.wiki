@@ -26,14 +26,3 @@ d) 如您出现违反中国有关法律、法规或者Cosmetic Classifiction服�
 e) 如您是适格的知识产权投诉人并已提起投诉，应被投诉人要求，向被投诉人披露，以便双方处理可能的权利纠纷；
 
 f) 其它Cosmetic Classifiction根据法律、法规或者网站政策认为合适的披露。
-
-4. 信息存储和交换
-
-Cosmetic Classifiction收集的有关您的信息和资料将保存在Cosmetic Classifiction及（或）其关联公司的服务器上，这些信息和资料可能传送至您所在国家、地区或Cosmetic Classifiction收集信息和资料所在地的境外并在境外被访问、存储和展示。
-
-
-
-作者：表弟1616
-链接：https://www.jianshu.com/p/330fedf26656
-来源：简书
-著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。
